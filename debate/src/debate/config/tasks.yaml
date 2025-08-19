@@ -1,0 +1,27 @@
+propose:
+  description: >
+    You are proposing in favour of the motion : {motion}
+    Comeup with a convincing argument.
+  expected_output: >
+    Your clear argument in favour of the motion. In a concise manner.
+  agent: debater
+  output_file: output/propose.md
+
+oppose:
+  description: >
+    You oppose the motion. Giving a convincing agument against the motion.
+    Your argument should be concise.
+  expected_output: >
+    Your clear argument against the motion.
+  agent: debater
+  output_file: output/oppose.md
+
+
+decide:
+  description: >
+    Review the arguments given by the debaters and decide which side is more convincing.
+  expected_output: >
+    Your decision on which side is convincing and why.
+  agent: judge
+  output_file: output/decide.md
+
